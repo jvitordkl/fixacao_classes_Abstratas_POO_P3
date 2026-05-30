@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Vitor\\Desktop\\POO\\fixacao_classes_abstratas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B4936686-8C82-4BEB-9367-F0EAFD72636E}|fixacao_classes_abstratas.csproj|c:\\users\\vitor\\desktop\\poo\\fixacao_classes_abstratas\\funcionariosfolder\\guardamunicipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4936686-8C82-4BEB-9367-F0EAFD72636E}|fixacao_classes_abstratas.csproj|solutionrelative:funcionariosfolder\\guardamunicipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4936686-8C82-4BEB-9367-F0EAFD72636E}|fixacao_classes_abstratas.csproj|c:\\users\\vitor\\desktop\\poo\\fixacao_classes_abstratas\\funcionariosfolder\\funcionarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4936686-8C82-4BEB-9367-F0EAFD72636E}|fixacao_classes_abstratas.csproj|solutionrelative:funcionariosfolder\\funcionarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4936686-8C82-4BEB-9367-F0EAFD72636E}|fixacao_classes_abstratas.csproj|c:\\users\\vitor\\desktop\\poo\\fixacao_classes_abstratas\\funcionariosfolder\\professor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4936686-8C82-4BEB-9367-F0EAFD72636E}|fixacao_classes_abstratas.csproj|solutionrelative:funcionariosfolder\\professor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4936686-8C82-4BEB-9367-F0EAFD72636E}|fixacao_classes_abstratas.csproj|c:\\users\\vitor\\desktop\\poo\\fixacao_classes_abstratas\\funcionariosfolder\\enfermeiro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4936686-8C82-4BEB-9367-F0EAFD72636E}|fixacao_classes_abstratas.csproj|solutionrelative:funcionariosfolder\\enfermeiro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4936686-8C82-4BEB-9367-F0EAFD72636E}|fixacao_classes_abstratas.csproj|c:\\users\\vitor\\desktop\\poo\\fixacao_classes_abstratas\\funcionariosfolder\\coletor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4936686-8C82-4BEB-9367-F0EAFD72636E}|fixacao_classes_abstratas.csproj|solutionrelative:funcionariosfolder\\coletor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4936686-8C82-4BEB-9367-F0EAFD72636E}|fixacao_classes_abstratas.csproj|c:\\users\\vitor\\desktop\\poo\\fixacao_classes_abstratas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4936686-8C82-4BEB-9367-F0EAFD72636E}|fixacao_classes_abstratas.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Coletor.cs",
+              "DocumentMoniker": "C:\\Users\\Vitor\\Desktop\\POO\\fixacao_classes_abstratas\\FuncionariosFolder\\Coletor.cs",
+              "RelativeDocumentMoniker": "FuncionariosFolder\\Coletor.cs",
+              "ToolTip": "C:\\Users\\Vitor\\Desktop\\POO\\fixacao_classes_abstratas\\FuncionariosFolder\\Coletor.cs",
+              "RelativeToolTip": "FuncionariosFolder\\Coletor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T01:40:13.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Enfermeiro.cs",
+              "DocumentMoniker": "C:\\Users\\Vitor\\Desktop\\POO\\fixacao_classes_abstratas\\FuncionariosFolder\\Enfermeiro.cs",
+              "RelativeDocumentMoniker": "FuncionariosFolder\\Enfermeiro.cs",
+              "ToolTip": "C:\\Users\\Vitor\\Desktop\\POO\\fixacao_classes_abstratas\\FuncionariosFolder\\Enfermeiro.cs",
+              "RelativeToolTip": "FuncionariosFolder\\Enfermeiro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T01:40:20.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Professor.cs",
+              "DocumentMoniker": "C:\\Users\\Vitor\\Desktop\\POO\\fixacao_classes_abstratas\\FuncionariosFolder\\Professor.cs",
+              "RelativeDocumentMoniker": "FuncionariosFolder\\Professor.cs",
+              "ToolTip": "C:\\Users\\Vitor\\Desktop\\POO\\fixacao_classes_abstratas\\FuncionariosFolder\\Professor.cs",
+              "RelativeToolTip": "FuncionariosFolder\\Professor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T01:39:33.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GuardaMunicipal.cs",
+              "DocumentMoniker": "C:\\Users\\Vitor\\Desktop\\POO\\fixacao_classes_abstratas\\FuncionariosFolder\\GuardaMunicipal.cs",
+              "RelativeDocumentMoniker": "FuncionariosFolder\\GuardaMunicipal.cs",
+              "ToolTip": "C:\\Users\\Vitor\\Desktop\\POO\\fixacao_classes_abstratas\\FuncionariosFolder\\GuardaMunicipal.cs",
+              "RelativeToolTip": "FuncionariosFolder\\GuardaMunicipal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T01:39:25.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Funcionarios.cs",
+              "DocumentMoniker": "C:\\Users\\Vitor\\Desktop\\POO\\fixacao_classes_abstratas\\FuncionariosFolder\\Funcionarios.cs",
+              "RelativeDocumentMoniker": "FuncionariosFolder\\Funcionarios.cs",
+              "ToolTip": "C:\\Users\\Vitor\\Desktop\\POO\\fixacao_classes_abstratas\\FuncionariosFolder\\Funcionarios.cs",
+              "RelativeToolTip": "FuncionariosFolder\\Funcionarios.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T01:37:26.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Vitor\\Desktop\\POO\\fixacao_classes_abstratas\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Vitor\\Desktop\\POO\\fixacao_classes_abstratas\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T01:34:10.434Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
